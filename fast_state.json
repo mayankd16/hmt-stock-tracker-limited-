@@ -1,0 +1,37 @@
+{
+  "https://hmtwatches.in/product-1268-hmt-kohinoor-quartz-b1-maroon-black-strap": {
+    "failure_alerted": false,
+    "failures": 0,
+    "name": "Product Detail",
+    "price": "N/A",
+    "status": "out_of_stock"
+  },
+  "https://hmtwatches.in/product-1271-hmt-kohinoor-quartz-b1-maroon-lbs": {
+    "failure_alerted": false,
+    "failures": 0,
+    "name": "Product Detail",
+    "price": "N/A",
+    "status": "out_of_stock"
+  },
+  "https://www.hmtwatches.in/product-1039-hmt-sangam-mgss-05-maroon": {
+    "failure_alerted": false,
+    "failures": 0,
+    "name": "Product Detail",
+    "price": "N/A",
+    "status": "out_of_stock"
+  },
+  "https://www.hmtwatches.in/product-1098-hmt-kohinoor-quartz-b1-maroon": {
+    "failure_alerted": false,
+    "failures": 0,
+    "name": "Product Detail",
+    "price": "N/A",
+    "status": "out_of_stock"
+  },
+  "https://www.hmtwatches.in/product-194-hmt-stellar-dasl-01-white": {
+    "failure_alerted": false,
+    "failures": 0,
+    "name": "Product Detail",
+    "price": "N/A",
+    "status": "in_stock"
+  }
+}
