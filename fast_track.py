@@ -17,7 +17,6 @@ WATCH_URLS = [
     "https://www.hmtwatches.in/product-1098-hmt-kohinoor-quartz-b1-maroon",
     "https://hmtwatches.in/product-1268-hmt-kohinoor-quartz-b1-maroon-black-strap",
     "https://hmtwatches.in/product-1271-hmt-kohinoor-quartz-b1-maroon-lbs",
-    "https://www.hmtwatches.in/product-194-hmt-stellar-dasl-01-white",
 ]
 
 IST = timezone(timedelta(hours=5, minutes=30), name="IST")
