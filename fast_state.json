@@ -25,6 +25,6 @@
     "failures": 0,
     "name": "Product Detail",
     "price": "N/A",
-    "status": "out_of_stock"
+    "status": "in_stock"
   }
 }
